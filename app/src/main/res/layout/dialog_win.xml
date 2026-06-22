@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_gradient_splash"
+    android:padding="32dp">
+
+    <!-- Emoji Trofi -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏆"
+        android:textSize="64sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Judul Selamat -->
+    <TextView
+        android:id="@+id/tvWinTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SELAMAT!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Nama Pemenang -->
+    <TextView
+        android:id="@+id/tvWinMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pemain X Menang!"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Tombol Main Lagi -->
+    <Button
+        android:id="@+id/btnPlayAgain"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="🔄  MAIN LAGI"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_btn_multiplayer"
+        android:stateListAnimator="@null"
+        android:elevation="4dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Tombol Ke Menu -->
+    <Button
+        android:id="@+id/btnBackToMenu"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="📋  MENU UTAMA"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_btn_reset"
+        android:stateListAnimator="@null"
+        android:elevation="4dp"/>
+
+</LinearLayout>

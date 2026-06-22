@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_splash">
+
+    <LinearLayout
+        android:id="@+id/splashContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Ikon game besar -->
+        <TextView
+            android:id="@+id/tvSplashIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎮"
+            android:textSize="80sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Judul Game -->
+        <TextView
+            android:id="@+id/tvSplashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MINI GAMES"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.15"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIC-TAC-TOE • 2048 • MEMORY"
+            android:textSize="13sp"
+            android:textColor="#e0c3fc"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:layout_marginBottom="48dp"/>
+
+        <!-- Loading indicator -->
+        <ProgressBar
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:indeterminateTint="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <!-- Credit di bawah -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:text="Made with ❤️ in Kotlin"
+        android:textSize="14sp"
+        android:textColor="#b8a9c9"/>
+
+</FrameLayout>
